@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "title": "Learn the event loop",
+    "body": "Understand how Node.js handles async work without multiple threads."
+  },
+  {
+    "id": 2,
+    "title": "Build a server with http module",
+    "body": "No Express yet — just the built-in http module."
+  }
+]
